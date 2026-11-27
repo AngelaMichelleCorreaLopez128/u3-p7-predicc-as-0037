@@ -1,4 +1,6 @@
 ## Problema **14** | Cantidad de lluvia (mm) | Humedad relativa |
+![alt text](image-4.png)
+![alt text](image-5.png)
 ## Angela Correa NC = 0037
 ## Primer código Cantidad_Lluvia
 #### 1. Resultado de la terminal
